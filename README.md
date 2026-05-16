@@ -1,4 +1,4 @@
-# Kanban Task Manager
+# Team Task Manager
 ### Manage your teams, projects and tasks
 
 ### How To Run:
